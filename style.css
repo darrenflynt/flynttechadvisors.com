@@ -175,3 +175,23 @@ footer { padding: 56px 0 40px; border-top: 1px solid var(--line); margin-top: 88
 .brand-name small { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: .62rem; letter-spacing: .18em; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
 .foot-logo { height: 96px; width: auto; margin-bottom: 26px; }
 @media (max-width: 480px) { .brand img { height: 34px; } .brand-name small { display: none; } }
+
+/* Articles */
+.art-list { margin-top: 36px; border-top: 1px solid var(--line); }
+.art-row { display: block; padding: 18px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.art-row:hover .art-title { color: var(--blue); }
+.art-meta { display: block; font-size: .8rem; color: var(--muted); font-weight: 600; letter-spacing: .04em; }
+.art-title { display: block; font-family: "Montserrat", sans-serif; font-weight: 700; color: var(--ink); font-size: 1.12rem; margin-top: 4px; }
+.article { max-width: 760px; padding-top: 56px; padding-bottom: 24px; }
+.article h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
+.article .back { display: inline-block; margin-bottom: 26px; text-decoration: none; font-weight: 600; font-size: .92rem; }
+.art-byline { color: var(--muted); margin-bottom: 32px; }
+.prose { font-size: 1.08rem; line-height: 1.75; }
+.prose h2 { font-size: 1.45rem; margin: 1.8em 0 .6em; }
+.prose h3 { font-size: 1.15rem; margin: 1.5em 0 .5em; }
+.prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1em; }
+.prose li { margin-bottom: .4em; }
+.prose blockquote { border-left: 3px solid var(--logo-blue); margin: 1.2em 0; padding: 4px 0 4px 18px; color: var(--muted); }
+.art-orig { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+.art-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 24px; flex-wrap: wrap; }
+.art-nav a { text-decoration: none; font-weight: 600; max-width: 48%; }
